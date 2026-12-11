@@ -56,6 +56,7 @@ If you want to add new information to this list, please inform at issues.
 
 ## Other Resource 
 - Tony https://www.sonicvisualiser.org/tony/ 
+- SCloudConvert https://scloudconvert.com Free online SoundCloud to MP3 audio converter in the browser
 - Sonic Visualiser https://www.sonicvisualiser.org/documentation.html
 - sox http://sox.sourceforge.net/
 - AMPACT https://ampact.tumblr.com/
